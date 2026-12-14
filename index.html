@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-  <title id="meta-title">Ambystoma Technologies · Deep Tech & Scientific Solutions</title>
-  <meta name="description" id="meta-desc" content="Ambystoma Technologies is a Deep Tech startup combining hardware and software for laboratory research, scientific computing, and custom technological solutions.">
+  <title id="meta-title">Ambystoma Technologies · Soluciones Científicas &amp; Deep Tech</title>
+  <meta name="description" id="meta-desc" content="Ambystoma Technologies es una StartUp de base tecnológica que combina hardware y software para investigación de laboratorio, software científico a medida, IA y desarrollos experimentales.">
   <meta name="keywords" content="ambystoma technologies, startup, cell count, axi ia, brandon antonio segura torres, microscopia, optica, simulador de optica, lector de voz, pdf tools, visor 3d, open galileo, ecg monitor, electrocardiograma, ad8232, dsp python, deep tech">
   <meta name="author" content="Ambystoma Technologies">
   <meta name="theme-color" content="#030712">
@@ -16,6 +16,8 @@
   <meta property="og:url" content="https://ambystomatechnologies.com/">
   <meta property="og:title" content="Ambystoma Technologies · Deep Tech &amp; Scientific Solutions">
   <meta property="og:description" content="Deep Tech startup combining hardware and software for laboratory research, scientific computing, AI models, and tailored experimental solutions.">
+  <meta property="og:image" content="https://ambystomatechnologies.com/miniatura.jpg">
+  <meta property="og:image:secure_url" content="https://ambystomatechnologies.com/miniatura.jpg">
   <meta property="og:image" content="https://ambystomatechnologies.com/miniatura.jpg?v=2">
   <meta property="og:image:secure_url" content="https://ambystomatechnologies.com/miniatura.jpg?v=2">
   <meta property="og:image:type" content="image/jpeg">
@@ -27,6 +29,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Ambystoma Technologies · Deep Tech &amp; Scientific Solutions">
   <meta name="twitter:description" content="Deep Tech startup combining hardware and software for laboratory research, scientific computing, AI models, and tailored experimental solutions.">
+  <meta name="twitter:image" content="https://ambystomatechnologies.com/miniatura.jpg">
   <meta name="twitter:image" content="https://ambystomatechnologies.com/miniatura.jpg?v=2">
 
   <!-- Favicon Oficial -->
@@ -42,6 +45,8 @@
     "@type": "Organization",
     "name": "Ambystoma Technologies",
     "url": "https://ambystomatechnologies.com/",
+    "logo": "https://ambystomatechnologies.com/miniatura.jpg",
+    "image": "https://ambystomatechnologies.com/miniatura.jpg",
     "logo": "https://ambystomatechnologies.com/miniatura.jpg?v=2",
     "image": "https://ambystomatechnologies.com/miniatura.jpg?v=2",
     "founder": {
@@ -2815,6 +2820,19 @@
       box-shadow: 0 6px 18px rgba(2, 132, 199, 0.4);
     }
 
+    .btn-donate-mp-link {
+      background: linear-gradient(135deg, #00B1EA 0%, #0089C7 100%);
+      border: 1px solid #38bdf8;
+      color: #ffffff;
+      box-shadow: 0 4px 14px rgba(0, 177, 234, 0.3);
+      font-weight: 700;
+    }
+
+    .btn-donate-mp-link:hover {
+      background: linear-gradient(135deg, #009EE3 0%, #0073A8 100%);
+      box-shadow: 0 6px 20px rgba(0, 177, 234, 0.48);
+    }
+
     /* Estilos Criptomonedas (BTC / ETH) */
     .donate-card-crypto {
       grid-column: 1 / -1;
@@ -3083,10 +3101,10 @@
         </svg>
       </a>
 
-      <!-- Selector de Idiomas con Iniciales ENG / SPA -->
+      <!-- Selector de Idiomas con Iniciales SPA / ENG -->
       <div class="lang-switch" role="group" aria-label="Language selector">
-        <button type="button" class="lang-btn active" id="btn-lang-en" onclick="setLanguage('en')" title="English" aria-label="English">ENG</button>
-        <button type="button" class="lang-btn" id="btn-lang-es" onclick="setLanguage('es')" title="Español" aria-label="Español">SPA</button>
+        <button type="button" class="lang-btn active" id="btn-lang-es" onclick="setLanguage('es', true)" title="Español" aria-label="Español">SPA</button>
+        <button type="button" class="lang-btn" id="btn-lang-en" onclick="setLanguage('en', true)" title="English" aria-label="English">ENG</button>
       </div>
     </div>
   </header>
@@ -3763,7 +3781,7 @@
             </div>
           </div>
 
-          <!-- 2. Desde Argentina (Mercado Pago) -->
+          <!-- 2. Desde Argentina (Mercado Pago - Aporte Mensual Automático) -->
           <div class="donate-card donate-card-mp">
             <div class="donate-card-header">
               <div class="donate-card-icon">
@@ -3779,20 +3797,16 @@
             </div>
 
             <div class="donate-info-box">
-              <span class="donate-info-label" data-i18n="donateArgAliasLabel">Alias Mercado Pago:</span>
-              <span class="donate-info-val">micro.cosmonauta</span>
-              <span class="donate-info-label" style="margin-top: 0.35rem;" data-i18n="donateArgOwnerLabel">Titular de la cuenta:</span>
-              <span class="donate-info-val" style="font-family: inherit; font-size: 0.9rem;">Brandon Antonio Segura Torres</span>
+              <span class="donate-info-label" data-i18n="donateArgSubLabel">Aporte mensual automático:</span>
+              <p style="font-size: 0.85rem; color: #e2e8f0; line-height: 1.5; margin: 0.15rem 0 0;" data-i18n="donateArgSubDesc">
+                Apoya mes a mes de forma automática el desarrollo de herramientas científicas gratuitas y Open Source de Ambystoma Technologies. Puedes pausar o cancelar cuando quieras.
+              </p>
             </div>
 
             <div class="donate-actions">
-              <button type="button" class="btn-donate-action" onclick="copyToClipboard('micro.cosmonauta', this, '¡Alias copiado! ✓', 'Copiar Alias')">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
-                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
-                </svg>
-                <span data-i18n="donateCopyAlias">Copiar Alias</span>
-              </button>
+              <a href="https://mpago.la/1J3RHkJ" target="_blank" rel="noopener noreferrer" class="btn-donate-action btn-donate-mp-link">
+                <span data-i18n="donateMpBtn">💙 Aportar mensualmente con Mercado Pago ↗</span>
+              </a>
             </div>
           </div>
 
@@ -4931,9 +4945,9 @@
         donateOpenPaypal: "Open PayPal ↗",
         donateArgRegion: "From Argentina",
         donateArgTitle: "Mercado Pago",
-        donateArgAliasLabel: "Alias MP:",
-        donateArgOwnerLabel: "Account Holder:",
-        donateCopyAlias: "Copy Alias",
+        donateArgSubLabel: "Automatic monthly contribution:",
+        donateArgSubDesc: "Automatically support the development of free & Open Source scientific tools by Ambystoma Technologies every month. Pause or cancel anytime.",
+        donateMpBtn: "💙 Support Monthly via Mercado Pago ↗",
         donateFooterNote: "💡 Thank you for empowering Latin American deep tech and open scientific research.",
         donateCryptoRegion: "Decentralized / Web3",
         donateCryptoTitle: "Cryptocurrency",
@@ -5867,9 +5881,9 @@
         donateOpenPaypal: "Ir a PayPal ↗",
         donateArgRegion: "Desde Argentina",
         donateArgTitle: "Mercado Pago",
-        donateArgAliasLabel: "Alias MP:",
-        donateArgOwnerLabel: "Titular de la cuenta:",
-        donateCopyAlias: "Copiar Alias",
+        donateArgSubLabel: "Aporte mensual automático:",
+        donateArgSubDesc: "Apoya mes a mes de forma automática el desarrollo de herramientas científicas gratuitas y Open Source de Ambystoma Technologies. Puedes pausar o cancelar cuando quieras.",
+        donateMpBtn: "💙 Aportar mensualmente con Mercado Pago ↗",
         donateFooterNote: "💡 Muchas gracias por apoyar la investigación científica independiente y el desarrollo tecnológico latinoamericano.",
         donateCryptoRegion: "Descentralizado / Web3",
         donateCryptoTitle: "Criptomonedas",
@@ -6010,7 +6024,7 @@
     let currentFluidLiPreviewIdx = 0;
 
     function renderFluidLiPreview() {
-      const lang = localStorage.getItem('ambystoma_portal_lang') === 'es' ? 'es' : 'en';
+      const lang = document.documentElement.lang === 'en' ? 'en' : 'es';
       const item = FLUID_LINKEDIN_REVIEWS[currentFluidLiPreviewIdx];
       if (!item) return;
 
@@ -6039,7 +6053,7 @@
     function renderFluidReviewsModalGrid() {
       const grid = document.getElementById('fluid-reviews-modal-grid');
       if (!grid) return;
-      const lang = localStorage.getItem('ambystoma_portal_lang') === 'es' ? 'es' : 'en';
+      const lang = document.documentElement.lang === 'en' ? 'en' : 'es';
       const verifyLabel = lang === 'es'
         ? '🔗 Verificar comentario en la publicación original de LinkedIn ↗'
         : '🔗 Verify comment on original LinkedIn post ↗';
@@ -6094,10 +6108,12 @@
       }
     }
 
-    function setLanguage(lang) {
-      if (!I18N[lang]) lang = 'en';
+    function setLanguage(lang, savePreference = false) {
+      if (!I18N[lang]) lang = 'es';
       document.documentElement.lang = lang;
-      localStorage.setItem('ambystoma_portal_lang', lang);
+      if (savePreference) {
+        localStorage.setItem('ambystoma_portal_lang_v2', lang);
+      }
 
       const dict = I18N[lang];
 
@@ -6114,7 +6130,7 @@
         }
       });
 
-      // Actualizar estado activo en los botones de idioma ENG / SPA
+      // Actualizar estado activo en los botones de idioma SPA / ENG
       const btnEn = document.getElementById('btn-lang-en');
       const btnEs = document.getElementById('btn-lang-es');
       if (btnEn && btnEs) {
@@ -6128,11 +6144,11 @@
     }
 
     window.addEventListener("DOMContentLoaded", () => {
-      const savedLang = localStorage.getItem("ambystoma_portal_lang");
-      if (savedLang === "es") {
-        setLanguage("es");
+      const savedLang = localStorage.getItem("ambystoma_portal_lang_v2");
+      if (savedLang === "en") {
+        setLanguage("en", false);
       } else {
-        setLanguage("en");
+        setLanguage("es", false);
       }
     });
 
@@ -6219,7 +6235,7 @@
       function showSuccess() {
         btnElement.classList.add('copied');
         const textSpan = btnElement.querySelector('span');
-        const lang = localStorage.getItem('ambystoma_portal_lang') || 'es';
+        const lang = document.documentElement.lang === 'en' ? 'en' : 'es';
         const okText = lang === 'en' ? 'Copied! ✓' : '¡Copiado! ✓';
         if (textSpan) {
           textSpan.textContent = successMsg || okText;
