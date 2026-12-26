@@ -2646,7 +2646,7 @@
 
     /* Estilos del Modal de Donaciones */
     .donate-modal-card {
-      max-width: 680px;
+      max-width: 740px;
     }
 
     .donate-logo-badge {
@@ -2703,6 +2703,7 @@
       display: flex;
       align-items: center;
       gap: 0.85rem;
+      min-height: 46px;
     }
 
     .donate-card-icon {
@@ -2755,6 +2756,18 @@
       gap: 0.35rem;
     }
 
+    .donate-card-paypal .donate-info-box,
+    .donate-card-mp .donate-info-box {
+      flex: 1;
+    }
+
+    .donate-info-note {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      line-height: 1.45;
+      margin: 0.2rem 0 0;
+    }
+
     .donate-info-label {
       font-size: 0.72rem;
       color: var(--text-muted);
@@ -2775,6 +2788,7 @@
       display: flex;
       gap: 0.65rem;
       margin-top: auto;
+      flex-wrap: wrap;
     }
 
     .btn-donate-action {
@@ -2782,14 +2796,15 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 0.45rem;
-      padding: 0.6rem 0.85rem;
+      gap: 0.4rem;
+      padding: 0.6rem 0.65rem;
       border-radius: 0.6rem;
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       font-weight: 600;
       font-family: inherit;
       cursor: pointer;
       text-decoration: none;
+      white-space: nowrap;
       transition: all 0.2s ease;
       border: 1px solid rgba(255, 255, 255, 0.14);
       background: rgba(255, 255, 255, 0.06);
@@ -3764,7 +3779,8 @@
 
             <div class="donate-info-box">
               <span class="donate-info-label" data-i18n="donateGlobalLabel">Cuenta / Correo de PayPal:</span>
-              <span class="donate-info-val">antoniovangritte@gmail.com</span>
+              <span class="donate-info-val" style="user-select: all;">antoniovangritte@gmail.com</span>
+              <p class="donate-info-note" data-i18n="donateGlobalNote">Donación directa desde cualquier país a través de PayPal.</p>
             </div>
 
             <div class="donate-actions">
@@ -3797,30 +3813,22 @@
             </div>
 
             <div class="donate-info-box">
-              <span class="donate-info-label" data-i18n="donateArgSubLabel">Aporte mensual automático:</span>
-              <p style="font-size: 0.85rem; color: #e2e8f0; line-height: 1.5; margin: 0.15rem 0 0;" data-i18n="donateArgSubDesc">
-                Apoya mes a mes de forma automática el desarrollo de herramientas científicas gratuitas y Open Source de Ambystoma Technologies. Puedes pausar o cancelar cuando quieras.
-              </p>
+              <span class="donate-info-label" data-i18n="donateArgOnceLabel">Alias (donación única):</span>
+              <span class="donate-info-val" style="user-select: all;">micro.cosmonauta</span>
+              <p class="donate-info-note" data-i18n="donateArgSubDesc">O apoya mes a mes en automático (puedes pausar o cancelar cuando quieras).</p>
             </div>
 
-            <div class="donate-actions" style="margin-top: 0 !important;">
+            <div class="donate-actions">
+              <button type="button" class="btn-donate-action" onclick="copyToClipboard('micro.cosmonauta', this, '', 'Copiar Alias')">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <span data-i18n="donateCopyAlias">Copiar Alias</span>
+              </button>
               <a href="https://mpago.la/1J3RHkJ" target="_blank" rel="noopener noreferrer" class="btn-donate-action btn-donate-mp-link">
-                <span data-i18n="donateMpBtn">💙 Aportar mensualmente con Mercado Pago ↗</span>
+                <span data-i18n="donateMpBtn">Apoyo Mensual ↗</span>
               </a>
-            </div>
-
-            <div class="donate-info-box" style="margin-top: auto !important;">
-              <span class="donate-info-label" data-i18n="donateArgOnceLabel">O donación por única vez (Alias):</span>
-              <div style="display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; flex-wrap: wrap;">
-                <span class="donate-info-val" style="user-select: all;">micro.cosmonauta</span>
-                <button type="button" class="btn-donate-action" style="flex: 0 0 auto !important; padding: 0.35rem 0.65rem !important; font-size: 0.76rem !important;" onclick="copyToClipboard('micro.cosmonauta', this, '', 'Copiar Alias')">
-                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
-                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
-                  </svg>
-                  <span data-i18n="donateCopyAlias">Copiar Alias</span>
-                </button>
-              </div>
             </div>
           </div>
 
@@ -4954,15 +4962,16 @@
         donateGlobalRegion: "Anywhere in the world",
         donateGlobalTitle: "PayPal International",
         donateGlobalLabel: "PayPal Account / Email:",
+        donateGlobalNote: "Direct donation from any country via PayPal.",
         donateCopyEmail: "Copy Email",
         donateCopied: "Copied! ✓",
         donateOpenPaypal: "Open PayPal ↗",
         donateArgRegion: "From Argentina",
         donateArgTitle: "Mercado Pago",
         donateArgSubLabel: "Automatic monthly contribution:",
-        donateArgSubDesc: "Automatically support the development of free & Open Source scientific tools by Ambystoma Technologies every month. Pause or cancel anytime.",
-        donateMpBtn: "💙 Support Monthly via Mercado Pago ↗",
-        donateArgOnceLabel: "Or one-time donation (Alias):",
+        donateArgSubDesc: "Or support automatically every month (pause or cancel anytime).",
+        donateMpBtn: "Monthly Support ↗",
+        donateArgOnceLabel: "Alias (one-time donation):",
         donateCopyAlias: "Copy Alias",
         donateFooterNote: "💡 Thank you for empowering Latin American deep tech and open scientific research.",
         donateCryptoRegion: "Decentralized / Web3",
@@ -5892,15 +5901,16 @@
         donateGlobalRegion: "De cualquier parte del mundo",
         donateGlobalTitle: "PayPal Internacional",
         donateGlobalLabel: "Cuenta / Correo de PayPal:",
+        donateGlobalNote: "Donación directa desde cualquier país a través de PayPal.",
         donateCopyEmail: "Copiar Correo",
         donateCopied: "¡Copiado! ✓",
         donateOpenPaypal: "Ir a PayPal ↗",
         donateArgRegion: "Desde Argentina",
         donateArgTitle: "Mercado Pago",
         donateArgSubLabel: "Aporte mensual automático:",
-        donateArgSubDesc: "Apoya mes a mes de forma automática el desarrollo de herramientas científicas gratuitas y Open Source de Ambystoma Technologies. Puedes pausar o cancelar cuando quieras.",
-        donateMpBtn: "💙 Aportar mensualmente con Mercado Pago ↗",
-        donateArgOnceLabel: "O donación por única vez (Alias):",
+        donateArgSubDesc: "O apoya mes a mes en automático (puedes pausar o cancelar cuando quieras).",
+        donateMpBtn: "Apoyo Mensual ↗",
+        donateArgOnceLabel: "Alias (donación única):",
         donateCopyAlias: "Copiar Alias",
         donateFooterNote: "💡 Muchas gracias por apoyar la investigación científica independiente y el desarrollo tecnológico latinoamericano.",
         donateCryptoRegion: "Descentralizado / Web3",
