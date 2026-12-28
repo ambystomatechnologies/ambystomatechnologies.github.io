@@ -8,7 +8,7 @@
   <meta name="description" id="meta-desc"
     content="Startup de Deep Tech especializada en desarrollo de software científico a medida, visión por computadora, modelos de IA e instrumentación experimental para laboratorios, universidades y equipos de I+D.">
   <meta name="keywords"
-    content="desarrollo de software cientifico, estudios cfd, simulacion cfd 3d, consultoria cfd, openfoam, paraview, simulador de tunel de viento, software para laboratorios, startup deep tech, inteligencia artificial para ciencia, vision por computadora microscopia, instrumentacion cientifica, ambystoma technologies, cell count axi ia, simulador optica 2d, open galileo, visor 3d cientifico, ecg python dsp">
+    content="desarrollo de software cientifico, estudios cfd, simulacion cfd 3d, diseno industrial 3d, diseno mecanico cad, autodesk inventor, cad open source, prototipado 3d, openfoam, paraview, simulador de tunel de viento, software para laboratorios, startup deep tech, inteligencia artificial para ciencia, vision por computadora microscopia, instrumentacion cientifica, ambystoma technologies, cell count axi ia, simulador optica 2d, open galileo, visor 3d cientifico, ecg python dsp">
   <meta name="author" content="Ambystoma Technologies">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#030712">
@@ -58,6 +58,7 @@
         "knowsAbout": [
           "Scientific Software Engineering",
           "Computational Fluid Dynamics (CFD)",
+          "3D Industrial & Mechanical CAD Design (Autodesk Inventor & Open Source)",
           "Laboratory Automation",
           "Computer Vision for Microscopy",
           "Computational Physics Simulation",
@@ -98,6 +99,7 @@
           "name": "Scientific R&D Engineering Capabilities",
           "itemListElement": [
             { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "3D Computational Fluid Dynamics (CFD) Studies & Visualization" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Custom 3D Industrial & Mechanical Design (Autodesk Inventor & Open Source CAD)" } },
             { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Custom Scientific Software (Desktop, Mobile & Web)" } },
             { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Computer Vision & Automated Microscopy Analysis" } },
             { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Dedicated AI & Deep Learning Models for Research" } },
@@ -1627,6 +1629,145 @@
         grid-template-columns: 1fr;
         padding: 1.35rem;
         gap: 1.5rem;
+      }
+    }
+
+    /* SECCIÓN DEDICADA: DISEÑO INDUSTRIAL Y MECÁNICO 3D (CAD) */
+    .cad-design-section {
+      position: relative;
+      background: transparent;
+      border-top: 1px solid rgba(255, 255, 255, 0.07);
+    }
+
+    .cad-showcase-card {
+      margin-top: 1.75rem;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 380px;
+      gap: 2.15rem;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(168, 85, 247, 0.32);
+      border-radius: 1.35rem;
+      padding: 1.85rem;
+      box-shadow: 0 14px 35px rgba(0, 0, 0, 0.25), 0 0 25px rgba(168, 85, 247, 0.08);
+      backdrop-filter: none;
+      -webkit-backdrop-filter: none;
+      transition: background 0.2s ease, border-color 0.2s ease;
+      align-items: stretch;
+    }
+
+    .cad-showcase-card:hover {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: rgba(168, 85, 247, 0.5);
+    }
+
+    .cad-scope-panel {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.1rem;
+    }
+
+    .cad-tools-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin-bottom: 1rem;
+    }
+
+    .cad-tool-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.34rem 0.78rem;
+      border-radius: 9999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    .cad-tool-pill.inventor {
+      background: rgba(168, 85, 247, 0.14);
+      border: 1px solid rgba(168, 85, 247, 0.4);
+      color: #e9d5ff;
+    }
+
+    .cad-tool-pill.opensource {
+      background: rgba(34, 197, 94, 0.12);
+      border: 1px solid rgba(34, 197, 94, 0.35);
+      color: #86efac;
+    }
+
+    .cad-step-num {
+      background: rgba(168, 85, 247, 0.14) !important;
+      border-color: rgba(168, 85, 247, 0.38) !important;
+      color: #c084fc !important;
+    }
+
+    .cad-media-panel {
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+      justify-content: space-between;
+    }
+
+    .cad-video-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      border-radius: 0.95rem;
+      overflow: hidden;
+      background: #0b1120;
+      border: 1px solid rgba(168, 85, 247, 0.38);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+    }
+
+    .cad-showcase-video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .cad-video-badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.28rem 0.72rem;
+      border-radius: 9999px;
+      background: rgba(3, 7, 18, 0.8);
+      border: 1px solid rgba(192, 132, 252, 0.5);
+      color: #e9d5ff;
+      font-size: 0.67rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      backdrop-filter: blur(6px);
+    }
+
+    .cad-video-live-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #c084fc;
+      box-shadow: 0 0 8px #c084fc;
+      display: inline-block;
+    }
+
+    @media (max-width: 960px) {
+      .cad-showcase-card {
+        grid-template-columns: 1fr;
+        padding: 1.35rem;
+        gap: 1.5rem;
+      }
+
+      .cad-media-panel {
+        order: -1;
+        width: 100%;
+        max-width: 340px;
+        margin: 0 auto;
       }
     }
 
@@ -4064,6 +4205,84 @@
     </div>
   </section>
 
+  <!-- SECCIÓN NUEVA: DISEÑO INDUSTRIAL Y MECÁNICO 3D A MEDIDA (CON EJEMPLO BRAZO ROBÓTICO EN BUCLE) -->
+  <section class="cad-design-section" id="cad-design">
+    <div class="section-wrap">
+      <div class="section-header-block">
+        <span class="section-tag" data-i18n="cadTag">DISEÑO INDUSTRIAL 3D · INGENIERÍA CAD</span>
+        <h2 class="section-title" data-i18n="cadTitle">Diseño industrial y mecánico 3D a medida</h2>
+        <p class="section-desc" data-i18n="cadSubtitle">Diseñamos piezas, mecanismos, carcasas y sistemas robóticos listos para fabricar, combinando ingeniería CAD profesional en Autodesk Inventor con la versatilidad de herramientas Open Source.</p>
+      </div>
+
+      <div class="cad-showcase-card">
+        <!-- Columna Izquierda: Alcance del Servicio CAD y Ventaja Competitiva -->
+        <div class="cad-scope-panel">
+          <div>
+            <span class="cfd-scope-eyebrow" style="color: #c084fc;" data-i18n="cadScopeEyebrow">DEL CONCEPTO AL PROTOTIPO FABRICABLE</span>
+            <h3 class="cfd-scope-heading" data-i18n="cadScopeHeading">Ingeniería CAD de precisión con estándar industrial y ecosistemas abiertos</h3>
+            <p class="cfd-scope-intro" data-i18n="cadScopeIntro">Transformamos ideas, bocetos o requerimientos técnicos en ensamblajes 3D funcionales validados mecánicamente, listos para impresión 3D, mecanizado CNC o producción en serie.</p>
+
+            <div class="cad-tools-row">
+              <span class="cad-tool-pill inventor" data-i18n="cadToolInventor">💎 Autodesk Inventor · Estándar Industrial</span>
+              <span class="cad-tool-pill opensource" data-i18n="cadToolOpenSource">🧩 CAD Open Source · Sin bloqueo de formatos</span>
+            </div>
+
+            <ul class="cfd-steps-list">
+              <li class="cfd-step-item">
+                <span class="cfd-step-num cad-step-num">01</span>
+                <div class="cfd-step-text" data-i18n="cadStep1"><strong>Modelado Paramétrico y Ensambles Complejos</strong>Diseño de mecanismos articulados, brazos robóticos, gabinetes técnicos y estructuras con control de tolerancias e interferencias.</div>
+              </li>
+              <li class="cfd-step-item">
+                <span class="cfd-step-num cad-step-num">02</span>
+                <div class="cfd-step-text" data-i18n="cadStep2"><strong>Autodesk Inventor + Herramientas Open Source</strong>Precisión paramétrica de grado industrial combinada con flujos abiertos para máxima flexibilidad, personalización y entrega en formatos universales.</div>
+              </li>
+              <li class="cfd-step-item">
+                <span class="cfd-step-num cad-step-num">03</span>
+                <div class="cfd-step-text" data-i18n="cadStep3"><strong>Archivos Listos para Manufactura y Prototipado</strong>Exportación limpia en STEP, IGES, STL y planos técnicos (DWG/DXF) preparados para impresión 3D, corte láser, mecanizado CNC o inyección.</div>
+              </li>
+              <li class="cfd-step-item">
+                <span class="cfd-step-num cad-step-num">04</span>
+                <div class="cfd-step-text" data-i18n="cadStep4"><strong>Integración Mecánica, Electrónica y CFD</strong>Diseños concebidos para alojar sensores, actuadores y PCBs reales, con transición directa a validación aerodinámica CFD 3D.</div>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="cfd-sectors-wrap">
+              <span class="cfd-sector-chip" data-i18n="cadSector1">Robótica &amp; Mecanismos</span>
+              <span class="cfd-sector-chip" data-i18n="cadSector2">Instrumental Científico</span>
+              <span class="cfd-sector-chip" data-i18n="cadSector3">Carcasas &amp; Electrónica</span>
+              <span class="cfd-sector-chip" data-i18n="cadSector4">Impresión 3D &amp; CNC</span>
+              <span class="cfd-sector-chip" data-i18n="cadSector5">Prototipado I+D</span>
+            </div>
+
+            <div class="cfd-cta-row">
+              <button type="button" class="btn-hero-accent" onclick="openContactModal('cad')" data-i18n="cadCtaBtn">✉️ Solicitar diseño industrial 3D →</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna Derecha: Video Vertical 3:4 en Bucle del Brazo Robótico -->
+        <div class="cad-media-panel">
+          <div class="cad-video-frame">
+            <video class="cad-showcase-video" autoplay muted loop playsinline preload="metadata" poster="media/robot-arm-poster.jpg">
+              <source src="media/robot-arm-cad.mp4" type="video/mp4">
+            </video>
+            <span class="cad-video-badge">
+              <span class="cad-video-live-dot"></span>
+              <span data-i18n="cadVideoBadge">DISEÑO REAL · AUTODESK INVENTOR</span>
+            </span>
+          </div>
+
+          <div class="cfd-case-strip">
+            <div class="cfd-case-title" data-i18n="cadCaseTitle">Ejemplo: Brazo Robótico Articulado a Medida</div>
+            <p class="cfd-case-desc" data-i18n="cadCaseDesc">Modelado estructural aligerado, integración de servomotores, pinza paralela funcional y validación cinemática completa lista para manufactura.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- SECCIÓN: DESARROLLO A MEDIDA PARA CIENTÍFICOS & HARDWARE EXPERIMENTAL -->
   <section class="custom-solutions-section" id="custom-solutions">
     <div class="section-wrap">
@@ -4940,6 +5159,7 @@
             <label for="contact-topic" data-i18n="contactTopicLabel">Tipo de proyecto o consulta</label>
             <select id="contact-topic" class="contact-select">
               <option value="Estudio / Simulación CFD 3D" data-topic-key="cfd" data-i18n="contactOptCfd">Estudio / Simulación CFD 3D (Aerodinámica y Fluidos)</option>
+              <option value="Diseño Industrial y Mecánico 3D (CAD)" data-topic-key="cad" data-i18n="contactOptCad">Diseño Industrial y Mecánico 3D (CAD / Prototipado)</option>
               <option value="Software Científico a Medida" data-topic-key="software" data-i18n="contactOptSoftware">Software Científico a Medida
                 (PC, Web o Móvil)</option>
               <option value="Visión por Computadora e IA" data-topic-key="ai" data-i18n="contactOptAi">Visión por Computadora / Modelos de
@@ -4997,6 +5217,7 @@
     <div class="footer-links">
       <a href="#suite" data-i18n="navSuite">Productos</a>
       <a href="#cfd-studies" data-i18n="navCfd">Estudios CFD</a>
+      <a href="#cad-design" data-i18n="navCad">Diseño 3D CAD</a>
       <a href="#custom-solutions" data-i18n="navCustom">Ingeniería I+D</a>
       <a href="#about" data-i18n="navAbout">Sobre Nosotros</a>
       <a href="https://www.linkedin.com/company/ambystoma-technologies/" target="_blank" rel="noopener noreferrer"
@@ -5076,6 +5297,29 @@
         cfdSector4: "Energy & Turbines",
         cfdSector5: "Industry & R&D",
         cfdCtaBtn: "✉️ Request a CFD study quote →",
+        navCad: "3D CAD Design",
+        // 3D Industrial & Mechanical Design Section (English)
+        cadTag: "3D INDUSTRIAL DESIGN · CAD ENGINEERING",
+        cadTitle: "Custom 3D Industrial & Mechanical Design",
+        cadSubtitle: "We design manufacturing-ready parts, mechanisms, enclosures, and robotic systems—combining industrial-grade Autodesk Inventor engineering with the flexibility of Open Source CAD tools.",
+        cadScopeEyebrow: "FROM CONCEPT TO MANUFACTURABLE PROTOTYPE",
+        cadScopeHeading: "Precision CAD engineering combining industrial standards & open ecosystems",
+        cadScopeIntro: "We turn concepts, sketches, or technical requirements into mechanically validated 3D assemblies ready for 3D printing, CNC machining, or series production.",
+        cadToolInventor: "💎 Autodesk Inventor · Industrial Standard",
+        cadToolOpenSource: "🧩 Open Source CAD · Zero format lock-in",
+        cadStep1: "<strong>Parametric Modeling & Complex Assemblies</strong>Design of articulated mechanisms, robotic arms, technical enclosures, and structures with tolerance and interference validation.",
+        cadStep2: "<strong>Autodesk Inventor + Open Source Ecosystem</strong>Industrial-grade parametric precision paired with open-source CAD workflows for maximum adaptability and universal file delivery.",
+        cadStep3: "<strong>Manufacturing & Prototyping Ready Files</strong>Clean exports in STEP, IGES, STL, and dimensioned drawings (DWG/DXF) ready for 3D printing, laser cutting, CNC, or molding.",
+        cadStep4: "<strong>Mechanical, Electronics & CFD Integration</strong>Parts engineered to house real sensors, actuators, and PCBs—seamlessly transitioning into our 3D CFD validation pipeline.",
+        cadSector1: "Robotics & Mechanisms",
+        cadSector2: "Scientific Instruments",
+        cadSector3: "Enclosures & Electronics",
+        cadSector4: "3D Printing & CNC",
+        cadSector5: "R&D Prototyping",
+        cadCtaBtn: "✉️ Request custom 3D design →",
+        cadVideoBadge: "REAL DESIGN · AUTODESK INVENTOR",
+        cadCaseTitle: "Example: Custom Articulated Robotic Arm",
+        cadCaseDesc: "Lightweight truss structural modeling, servo actuator integration, functional parallel gripper, and full kinematic validation ready for fabrication.",
         opticsLicenseBadge: "Open Source · Free",
         opticsTitle: "2D Optics Simulator",
         opticsDesc: "Interactive ray tracer & optics simulator: 7-color spectral refraction, deformable custom lenses, prisms, mirrors, and 12 physics demos.",
@@ -5126,6 +5370,7 @@
         contactEmailLabel: "Official contact email:",
         contactTopicLabel: "Project or inquiry type",
         contactOptCfd: "3D CFD Study / Simulation (Aerodynamics & Fluids)",
+        contactOptCad: "Custom 3D Industrial & Mechanical Design (CAD / Prototyping)",
         contactOptSoftware: "Custom Scientific Software (Desktop, Web, or Mobile)",
         contactOptAi: "Computer Vision / AI Models",
         contactOptHw: "Experimental Hardware & Instrumentation",
@@ -6071,6 +6316,29 @@
         cfdSector4: "Energía & Turbinas",
         cfdSector5: "Industria & I+D",
         cfdCtaBtn: "✉️ Solicitar presupuesto de estudio CFD →",
+        navCad: "Diseño 3D CAD",
+        // Sección Diseño Industrial y Mecánico 3D (Español)
+        cadTag: "DISEÑO INDUSTRIAL 3D · INGENIERÍA CAD",
+        cadTitle: "Diseño industrial y mecánico 3D a medida",
+        cadSubtitle: "Diseñamos piezas, mecanismos, carcasas y sistemas robóticos listos para fabricar, combinando ingeniería CAD profesional en Autodesk Inventor con la versatilidad de herramientas Open Source.",
+        cadScopeEyebrow: "DEL CONCEPTO AL PROTOTIPO FABRICABLE",
+        cadScopeHeading: "Ingeniería CAD de precisión con estándar industrial y ecosistemas abiertos",
+        cadScopeIntro: "Transformamos ideas, bocetos o requerimientos técnicos en ensamblajes 3D funcionales validados mecánicamente, listos para impresión 3D, mecanizado CNC o producción en serie.",
+        cadToolInventor: "💎 Autodesk Inventor · Estándar Industrial",
+        cadToolOpenSource: "🧩 CAD Open Source · Sin bloqueo de formatos",
+        cadStep1: "<strong>Modelado Paramétrico y Ensambles Complejos</strong>Diseño de mecanismos articulados, brazos robóticos, gabinetes técnicos y estructuras con control de tolerancias e interferencias.",
+        cadStep2: "<strong>Autodesk Inventor + Herramientas Open Source</strong>Precisión paramétrica de grado industrial combinada con flujos abiertos para máxima flexibilidad, personalización y entrega en formatos universales.",
+        cadStep3: "<strong>Archivos Listos para Manufactura y Prototipado</strong>Exportación limpia en STEP, IGES, STL y planos técnicos (DWG/DXF) preparados para impresión 3D, corte láser, mecanizado CNC o inyección.",
+        cadStep4: "<strong>Integración Mecánica, Electrónica y CFD</strong>Diseños concebidos para alojar sensores, actuadores y PCBs reales, con transición directa a validación aerodinámica CFD 3D.",
+        cadSector1: "Robótica & Mecanismos",
+        cadSector2: "Instrumental Científico",
+        cadSector3: "Carcasas & Electrónica",
+        cadSector4: "Impresión 3D & CNC",
+        cadSector5: "Prototipado I+D",
+        cadCtaBtn: "✉️ Solicitar diseño industrial 3D →",
+        cadVideoBadge: "DISEÑO REAL · AUTODESK INVENTOR",
+        cadCaseTitle: "Ejemplo: Brazo Robótico Articulado a Medida",
+        cadCaseDesc: "Modelado estructural aligerado, integración de servomotores, pinza paralela funcional y validación cinemática completa lista para manufactura.",
         opticsLicenseBadge: "Open Source · Gratuito",
         opticsTitle: "Simulador de Óptica 2D",
         opticsDesc: "Simulador interactivo de física óptica y trazador de rayos: dispersión espectral en 7 colores, lentes deformables personalizadas, prismas, espejos y 12 demos de física.",
@@ -6121,6 +6389,7 @@
         contactEmailLabel: "Correo oficial de contacto:",
         contactTopicLabel: "Tipo de proyecto o consulta",
         contactOptCfd: "Estudio / Simulación CFD 3D (Aerodinámica y Fluidos)",
+        contactOptCad: "Diseño Industrial y Mecánico 3D (CAD / Prototipado)",
         contactOptSoftware: "Software Científico a Medida (PC, Web o Móvil)",
         contactOptAi: "Visión por Computadora / Modelos de IA",
         contactOptHw: "Instrumentación y Hardware Experimental",
