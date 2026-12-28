@@ -1386,31 +1386,6 @@
       transform: scale(1.03);
     }
 
-    .fluid-video-pill {
-      position: absolute;
-      right: 8px;
-      bottom: 8px;
-      display: inline-flex;
-      align-items: center;
-      gap: 0.3rem;
-      padding: 0.26rem 0.65rem;
-      border-radius: 9999px;
-      background: rgba(2, 132, 199, 0.88);
-      border: 1px solid rgba(125, 211, 252, 0.45);
-      color: #ffffff;
-      font-size: 0.7rem;
-      font-weight: 700;
-      letter-spacing: 0.02em;
-      backdrop-filter: blur(4px);
-      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.45);
-      transition: background 0.2s ease, transform 0.2s ease;
-    }
-
-    .fluid-video-preview-wrap:hover .fluid-video-pill {
-      background: #0284c7;
-      transform: translateY(-1px);
-    }
-
     /* SECCIÓN DEDICADA: ESTUDIOS E INGENIERÍA CFD 3D */
     .cfd-studies-section {
       position: relative;
@@ -3740,7 +3715,6 @@
               <video class="fluid-video-preview" autoplay muted loop playsinline preload="metadata" poster="media/wind-tunnel-poster.jpg">
                 <source src="media/wind-tunnel-preview.mp4" type="video/mp4">
               </video>
-              <span class="fluid-video-pill" data-i18n="fluidVideoPill">▶ Probar en vivo →</span>
             </a>
 
             <!-- Widget Interactivo de Comentarios Reales de Ingenieros en LinkedIn -->
@@ -3985,7 +3959,7 @@
       <div class="section-header-block">
         <span class="section-tag" data-i18n="cfdTag">ESTUDIOS CFD 3D · INGENIERÍA DE FLUIDOS</span>
         <h2 class="section-title" data-i18n="cfdTitle">Estudios de Dinámica de Fluidos Computacional (CFD) llave en mano</h2>
-        <p class="section-desc" data-i18n="cfdSubtitle">En Ambystoma Technologies ejecutamos estudios CFD 3D completos de principio a fin: desde la preparación de tu geometría CAD/STL y el mallado adaptativo hasta la simulación física, el balance de fuerzas y la visualización científica 360°.</p>
+        <p class="section-desc" data-i18n="cfdSubtitle">En Ambystoma Technologies ejecutamos estudios CFD 3D completos de principio a fin: trabajamos a partir de tu modelo CAD/STL o diseñamos la pieza 3D desde cero, encargándonos del mallado adaptativo, la simulación física, el balance de fuerzas y la visualización científica 360°.</p>
       </div>
 
       <div class="cfd-showcase-card">
@@ -4017,13 +3991,13 @@
         <div class="cfd-scope-panel">
           <div>
             <span class="cfd-scope-eyebrow" data-i18n="cfdScopeEyebrow">NOS ENCARGAMOS DE TODO EL ESTUDIO</span>
-            <h3 class="cfd-scope-heading" data-i18n="cfdScopeHeading">De tu modelo 3D a resultados de ingeniería listos para decidir</h3>
-            <p class="cfd-scope-intro" data-i18n="cfdScopeIntro">No necesitas configurar solvers ni preparar mallas complejas: solo compártenos tu pieza o desafío aerodinámico y nuestro equipo se encarga de todo el ciclo computacional.</p>
+            <h3 class="cfd-scope-heading" data-i18n="cfdScopeHeading">Desde el concepto o modelo 3D hasta resultados listos para decidir</h3>
+            <p class="cfd-scope-intro" data-i18n="cfdScopeIntro">No necesitas contar con un modelo previo ni configurar solvers complejos: podemos partir de tu pieza existente o diseñarla en 3D desde cero en Ambystoma, y encargarnos de todo el ciclo computacional.</p>
 
             <ul class="cfd-steps-list">
               <li class="cfd-step-item">
                 <span class="cfd-step-num">01</span>
-                <div class="cfd-step-text" data-i18n="cfdStep1"><strong>Preparación Geométrica CAD / STL</strong>Limpieza, cierre estanco (watertight), escalado a dimensiones reales y alineación precisa respecto al flujo y ángulo de ataque.</div>
+                <div class="cfd-step-text" data-i18n="cfdStep1"><strong>Diseño 3D desde Cero o Preparación CAD / STL</strong>Modelamos tu pieza en 3D desde cero según tus requerimientos o preparamos tu archivo existente (limpieza, cierre estanco, escalado real y alineación al flujo).</div>
               </li>
               <li class="cfd-step-item">
                 <span class="cfd-step-num">02</span>
@@ -5040,12 +5014,11 @@
         fluidLicenseBadge: "Open Source · Free",
         fluidTitle: "Wind Tunnel Simulator",
         fluidDesc: "Real-time 2D Navier-Stokes CFD simulator: NACA airfoils, drag & lift telemetry, vortex streets, Venturi effect, particle tracers, and 12 fluid physics demos. 100% in-browser.",
-        fluidVideoPill: "▶ Try live →",
         navCfd: "CFD Studies",
         // CFD Studies Section (English)
         cfdTag: "3D CFD STUDIES · FLUID ENGINEERING",
         cfdTitle: "Turnkey Computational Fluid Dynamics (CFD) Studies",
-        cfdSubtitle: "At Ambystoma Technologies, we execute end-to-end 3D CFD studies—from CAD/STL geometry preparation and adaptive meshing to physical simulation, force quantification, and 360° scientific visualization.",
+        cfdSubtitle: "At Ambystoma Technologies, we execute end-to-end 3D CFD studies: we work from your existing CAD/STL files or design the 3D geometry from scratch—handling adaptive meshing, physics simulation, force quantification, and 360° scientific visualization.",
         cfdVideoBadge: "REAL CASE STUDY · OPENFOAM + PARAVIEW 360°",
         cfdCaseTitle: "Case study: 3D Aerodynamics of the Andean Condor (Vultur gryphus)",
         cfdCaseDesc: "Full-scale transient simulation (3.00 m wingspan) quantifying lift, drag, and wingtip micro-vortices across 12 slotted primary feathers under soaring and 100 km/h mountain gust regimes.",
@@ -5054,9 +5027,9 @@
         cfdMetric3: "RANS k-ω SST turbulence",
         cfdMetric4: "L/D forces + 360° render",
         cfdScopeEyebrow: "WE HANDLE THE ENTIRE CFD WORKFLOW",
-        cfdScopeHeading: "From your 3D file to validated engineering decisions",
-        cfdScopeIntro: "No need to configure solvers or build complex meshes—just share your geometry or aerodynamic challenge and our team handles the complete computational pipeline.",
-        cfdStep1: "<strong>CAD / STL Geometry Preparation</strong>Cleanup, watertight repair, true-scale sizing, and precise alignment to inflow velocity and angle of attack.",
+        cfdScopeHeading: "From concept or 3D file to validated engineering decisions",
+        cfdScopeIntro: "No need to bring a finished CAD file or configure complex solvers: we can start from your existing part or design the 3D geometry from scratch at Ambystoma, handling the entire computational pipeline.",
+        cfdStep1: "<strong>3D Design from Scratch or CAD / STL Preparation</strong>We model your part in 3D from scratch to your specifications or prepare your existing file (cleanup, watertight repair, true-scale sizing, and flow alignment).",
         cfdStep2: "<strong>Adaptive Volumetric Meshing</strong>Virtual wind tunnel setup and hexahedral octree meshing with local refinement on critical edges and wakes, verified with zero quality errors.",
         cfdStep3: "<strong>Physics Simulation & Turbulence Modeling</strong>Boundary conditions, multi-velocity operating regimes, and transient OpenFOAM solving (RANS k-ω SST) with strict convergence control.",
         cfdStep4: "<strong>Executive Deliverables & 360° Visualization</strong>Lift, drag, moments, and aerodynamic efficiency (L/D), pressure and velocity maps, 360° ParaView animations, and a complete engineering report.",
@@ -6036,12 +6009,11 @@
         fluidLicenseBadge: "Open Source · Gratuito",
         fluidTitle: "Simulador de Túnel de Viento",
         fluidDesc: "Simulador CFD 2D de Navier-Stokes en tiempo real: perfiles NACA, telemetría de arrastre y sustentación, calles de vórtices, efecto Venturi, trazadores de partículas y 12 demos de física de fluidos. 100% en el navegador.",
-        fluidVideoPill: "▶ Probar en vivo →",
         navCfd: "Estudios CFD",
         // Sección Estudios CFD 3D (Español)
         cfdTag: "ESTUDIOS CFD 3D · INGENIERÍA DE FLUIDOS",
         cfdTitle: "Estudios de Dinámica de Fluidos Computacional (CFD) llave en mano",
-        cfdSubtitle: "En Ambystoma Technologies ejecutamos estudios CFD 3D completos de principio a fin: desde la preparación de tu geometría CAD/STL y el mallado adaptativo hasta la simulación física, el balance de fuerzas y la visualización científica 360°.",
+        cfdSubtitle: "En Ambystoma Technologies ejecutamos estudios CFD 3D completos de principio a fin: trabajamos a partir de tu modelo CAD/STL o diseñamos la pieza 3D desde cero, encargándonos del mallado adaptativo, la simulación física, el balance de fuerzas y la visualización científica 360°.",
         cfdVideoBadge: "CASO REAL · OPENFOAM + PARAVIEW 360°",
         cfdCaseTitle: "Caso de estudio: Aerodinámica 3D del Cóndor Andino (Vultur gryphus)",
         cfdCaseDesc: "Simulación transitoria a escala real (3,00 m de envergadura) validando sustentación, resistencia aerodinámica y microvórtices en las 12 plumas primarias bajo regímenes de planeo y ráfagas de hasta 100 km/h.",
@@ -6050,9 +6022,9 @@
         cfdMetric3: "Turbulencia RANS k-ω SST",
         cfdMetric4: "Fuerzas L/D + Render 360°",
         cfdScopeEyebrow: "NOS ENCARGAMOS DE TODO EL ESTUDIO",
-        cfdScopeHeading: "De tu modelo 3D a resultados de ingeniería listos para decidir",
-        cfdScopeIntro: "No necesitas configurar solvers ni preparar mallas complejas: solo compártenos tu pieza o desafío aerodinámico y nuestro equipo se encarga de todo el ciclo computacional.",
-        cfdStep1: "<strong>Preparación Geométrica CAD / STL</strong>Limpieza, cierre estanco (watertight), escalado a dimensiones reales y alineación precisa respecto al flujo y ángulo de ataque.",
+        cfdScopeHeading: "Desde el concepto o modelo 3D hasta resultados listos para decidir",
+        cfdScopeIntro: "No necesitas contar con un modelo previo ni configurar solvers complejos: podemos partir de tu pieza existente o diseñarla en 3D desde cero en Ambystoma, y encargarnos de todo el ciclo computacional.",
+        cfdStep1: "<strong>Diseño 3D desde Cero o Preparación CAD / STL</strong>Modelamos tu pieza en 3D desde cero según tus requerimientos o preparamos tu archivo existente (limpieza, cierre estanco, escalado real y alineación al flujo).",
         cfdStep2: "<strong>Mallado Volumétrico Adaptativo</strong>Construcción del túnel virtual y mallas hexaédricas con refinamiento local en aristas críticas y estela, verificadas con cero errores de calidad.",
         cfdStep3: "<strong>Simulación Física y Modelado de Turbulencia</strong>Configuración de condiciones de contorno, múltiples velocidades de viento/flujo y resolución en OpenFOAM (RANS k-ω SST / transitorio) con control de convergencia.",
         cfdStep4: "<strong>Entregables Ejecutivos y Visualización 360°</strong>Cálculo de sustentación, arrastre, momentos y eficiencia (L/D), mapas de presión y velocidad, animaciones 360° en ParaView e informe técnico completo.",
