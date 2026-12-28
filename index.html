@@ -2351,6 +2351,38 @@
       line-height: 1.6;
     }
 
+    .outreach-photo-wrap {
+      display: block;
+      width: 100%;
+      flex: 1;
+      min-height: 155px;
+      max-height: 220px;
+      border-radius: 0.85rem;
+      overflow: hidden;
+      border: 1px solid rgba(244, 114, 182, 0.28);
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.4);
+      transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+    }
+
+    .outreach-photo-wrap:hover {
+      border-color: rgba(244, 114, 182, 0.65);
+      box-shadow: 0 10px 28px rgba(220, 39, 67, 0.25);
+      transform: translateY(-2px);
+    }
+
+    .outreach-photo-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 45%;
+      display: block;
+      transition: transform 0.35s ease;
+    }
+
+    .outreach-photo-wrap:hover .outreach-photo-img {
+      transform: scale(1.04);
+    }
+
     .btn-instagram {
       display: inline-flex;
       align-items: center;
@@ -4245,6 +4277,11 @@
               microscópico a través de microfotografía de alta resolución y ciencia abierta.
             </p>
           </div>
+          <a href="https://www.instagram.com/micro.cosmonauta/" target="_blank" rel="noopener noreferrer"
+            class="outreach-photo-wrap" title="Microfotografía por @micro.cosmonauta">
+            <img src="micro-cosmonauta.jpg" alt="Microfotografía de embrión de Ambystoma por @micro.cosmonauta"
+              class="outreach-photo-img" loading="lazy">
+          </a>
           <div>
             <a href="https://www.instagram.com/micro.cosmonauta/" target="_blank" rel="noopener noreferrer"
               class="btn-instagram" title="Instagram @micro.cosmonauta">
